@@ -1,0 +1,11 @@
+/* Simple professional Time New Roman theme */
+* { box-sizing:border-box; margin:0; padding:0; font-family:'Times New Roman', serif; }
+body { background:#f7fafc; color:#1f2937; line-height:1.6; min-height:100vh; font-family:'Times New Roman', serif; padding:20px; }
+h1,h2,h3,h4,h5,h6 { color:#111827; margin:0 0 0.5rem; font-weight:500; }
+a { color:#1d4ed8; text-decoration:none; }
+a:hover { text-decoration:underline; }
+.container, .card, .box, .navbar, .form-panel, .content { background:#ffffff; border:1px solid #e5e7eb; border-radius:8px; padding:16px; margin-bottom:16px; }
+input, select, textarea, button { font-family:'Times New Roman', serif; font-size:16px; }
+input, select, textarea { width:100%; border:1px solid #cbd5e1; border-radius:6px; padding:8px 10px; background:#ffffff; color:#111827; }
+button { padding:8px 12px; border:1px solid #cbd5e1; background:#f8fafc; color:#1f2937; border-radius:6px; cursor:pointer; }
+button:hover { background:#e2e8f0; }

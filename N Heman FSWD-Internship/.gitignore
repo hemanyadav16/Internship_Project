@@ -1,0 +1,186 @@
+# dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+/dist
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor directories and files
+.vscode
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vite
+dist/
+.vite/
+
+# Parcel
+dist/
+
+# Logs
+logs
+*.log
+lerna-debug.log*
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local development
+.env.local
+.env.*.local
+
+# Build outputs
+out/
+build/
+
+# Cache
+.cache/
+.eslintcache
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# IDE settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+*.app
+*.dmg
+
+# Windows
+*.exe
+*.dll
+*.win
+
+# Linux
+*.out
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.backup
+*.bak
+
+# Configuration
+config.js
+secrets.json
+
+# Node modules (all variations)
+/node_modules
+node_modules/
+
+# Lock files (optional, include them if collaborative)
+# package-lock.json
+# yarn.lock
+
+# Generated files
+*.generated.js
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Development environment
+.env.development
+
+# Production environment secrets (never commit)
+.env.production
+.env.production.local
+
+# Optional eslint cache
+.eslintcache
+
+# Temporary development files
+*.old
+*.new
+
+# Unused dependencies report
+npm-check-updates-report.json
+
+# Vite specific
+dist/
+.vite/
+
+# Next.js
+.next/
+out/
+
+# Gatsby
+.cache/
+public/
+
+# IDE temp files
+*.tmp
+*.bak
+*~.txt
+
+# Misc
+.DS_Store
+Thumbs.db
